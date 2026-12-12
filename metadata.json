@@ -1,0 +1,6 @@
+{
+  "name": "SafeHaul",
+  "description": "Weather-aware truck routing dashboard comparing alternative corridors, checkpoint hazards, load-weight wind rules, and 48-hour forecast heatmaps.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
